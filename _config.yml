@@ -3,3 +3,6 @@ plugins:
   - jekyll-sitemap
 
 url: "https://ikkun1913.github.io"
+
+include:
+  - .well-known

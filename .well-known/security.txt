@@ -1,0 +1,6 @@
+Contact: mailto:security@ikkun19.f5.si
+Contact: https://github.com/ikkun1913/ikkun1913.github.io/security/advisories/new
+Expires: 2027-12-19T00:00:00.000Z
+Preferred-Languages: ja, en
+Canonical: https://ikkun1913.github.io/.well-known/security.txt
+Canonical: https://ikkun19.f5.si/.well-known/security.txt
