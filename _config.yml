@@ -2,7 +2,8 @@ plugins:
   - jekyll-feed
   - jekyll-sitemap
 
-url: "https://ikkun1913.github.io"
+# url: "https://ikkun1913.github.io"
+url: "https://Ikkun19.f5.si"
 
 include:
   - .well-known
